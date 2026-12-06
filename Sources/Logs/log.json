@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-10-18T25:61:99Z",
+    "service_id": "auth-microservice-v2",
+    "log_level": "WARNING_HIGH",
+    "error_code": "FIVE_HUNDRED",
+    "message": "Database connection timeout while executing query: SELECT * FROM users;"
+  },
+  {
+    "timestamp": "2026-10-18T12:30:00Z",
+    "service_id": "payment-service",
+    "log_level": "INFO",
+    "error_code": "200",
+    "message": "Transaction successfully processed for user ID 8892."
+  }
+]
