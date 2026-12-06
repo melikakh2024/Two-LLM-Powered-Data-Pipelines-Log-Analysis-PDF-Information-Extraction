@@ -1,7 +1,8 @@
 # LLM-Powered Data Pipelines
 
+!(LLM-Powered Pipeline)[Images/1.jpg]
 
-!(LLM-Powered Pipeline)[./Images/1.jpg]
+
 <details>
 <summary> Log Parsing and Analysis Using LLMs </summary>
 
