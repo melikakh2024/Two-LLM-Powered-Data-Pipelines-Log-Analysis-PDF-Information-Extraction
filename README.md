@@ -1,6 +1,6 @@
 # LLM-Powered Data Pipelines
 
-!(LLM-Powered Pipeline)[Images/1.jpg]
+![LLM-Powered Pipeline](Images/1.jpg)
 
 
 <details>
