@@ -1,7 +1,7 @@
-# Two-LLM-Powered-Data-Pipelines-Log-Analysis-PDF-Information-Extraction
+# LLM-Powered Data Pipelines
 
 
-!(LLM-POwered Pipeline)[./Images/1.jpg}
+!(LLM-Powered Pipeline)[./Images/1.jpg]
 <details>
 <summary> Log Parsing and Analysis Using LLMs </summary>
 
